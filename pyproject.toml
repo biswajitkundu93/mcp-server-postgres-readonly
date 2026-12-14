@@ -1,0 +1,7 @@
+[project]
+name = "mcp-server-postgres-readonly"
+version = "0.1.0"
+description = "Guardrailed read-only PostgreSQL MCP server with PII masking"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.0.0", "psycopg[binary]>=3.1.0"]
